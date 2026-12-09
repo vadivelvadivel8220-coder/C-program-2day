@@ -1,0 +1,18 @@
+#include <stdio.h>
+int main()
+{
+    int experience;
+    float salary;
+
+    printf("Enter years of experience: ");
+    scanf("%d", &experience);
+
+    printf("Enter basic salary: ");
+    scanf("%f", &salary);
+
+    if(experience > 5 && salary > 25000)
+    {
+        printf("Eligible for Special Bonus");
+    }
+    return 0;
+}
