@@ -1,0 +1,47 @@
+#include <stdio.h>
+int main()
+{
+    int units;
+    char type;
+    float rate, bill;
+
+    printf("Enter units consumed: ");
+    scanf("%d", &units);
+
+    printf("Enter connection type (D/C): ");
+    scanf(" %c", &type);
+
+    if(type == 'D' || type == 'd')
+    {
+        if(units <= 100)
+        {
+            rate = 2;
+        }
+        else
+        {
+            rate = 4;
+        }
+
+        bill = units * rate;
+        printf("Bill Amount = %.2f", bill);
+    }
+    else if(type == 'C' || type == 'c')
+    {
+        if(units <= 100)
+        {
+            rate = 5;
+        }
+        else
+        {
+            rate = 8;
+        }
+
+        bill = units * rate;
+        printf("Bill Amount = %.2f", bill);
+    }
+    else
+    {
+        printf("Invalid connection type");
+    }
+    return 0;
+}
