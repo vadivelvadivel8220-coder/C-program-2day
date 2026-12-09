@@ -1,0 +1,21 @@
+#include <stdio.h>
+int main()
+{
+    int userID, pin;
+
+    printf("Enter User ID: ");
+    scanf("%d", &userID);
+
+    printf("Enter PIN: ");
+    scanf("%d", &pin);
+
+    if(userID == 1001 && pin == 1234)
+    {
+        printf("Login Successful");
+    }
+    else
+    {
+        printf("Invalid Login");
+    }
+    return 0;
+}
